@@ -1,0 +1,12 @@
+MINHA COLEÇÃO — como publicar e instalar no Android
+
+1) No GitHub, crie um repositório novo e público chamado: perfumes
+2) Clique em "uploading an existing file" e arraste os 6 arquivos do app:
+   index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png, icon-maskable-512.png
+   Clique em "Commit changes".
+3) Abra https://github.com/pfssufmg/perfumes/settings/pages
+   Branch: main  /  / (root)  > Save. Aguarde 1-2 minutos.
+4) No celular, abra https://pfssufmg.github.io/perfumes/ no CHROME > menu ⋮ > Instalar app.
+
+O app já vem com seus 5 perfumes e os 2 da lista de desejos. Edite à vontade.
+Faça "Salvar backup" de vez em quando (fim da aba Coleção).
